@@ -1,5 +1,3 @@
-# Defining Blocks using JSON
-
 ```
 [
   {
