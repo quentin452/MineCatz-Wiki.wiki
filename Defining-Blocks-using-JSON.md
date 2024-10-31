@@ -18,6 +18,8 @@ Each object represents a single block and must contain an id.
 
 **texture**
 
+-
+
 The texture will default to the id, however can be set with a string or an object. 
 A string will set the texture for all the sides of the block, 
 whereas an object can define individual sides. The following sides can be used
@@ -36,6 +38,7 @@ side    | all the sides              |          | posX, negX, posZ, negZ
 
 **transparent**
 
+-
 Controls if the block is transparent or not. Default is false.
 
 **lightLevel**
